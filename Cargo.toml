@@ -3,7 +3,7 @@ name = "ocoeco"
 version = "0.82.2"
 edition = "2021"
 description = "The Open Commons Observatory's ecosystem: places that say what they are, and lenses that bring them into focus"
-license = "MIT OR Apache-2.0"
+license = "0BSD"
 
 [build-dependencies]
 toml = "0.8"
